@@ -20,7 +20,7 @@
 		"repository": "coworkinc/plugin-db-postgres-js"
 	},
 	"dependencies": {
-		"@mailflare/plugin-sdk": "*",
+		"@genius/workspace-plugin-sdk": "*",
 		"postgres": "^3.4.9"
 	},
 	"license": "MIT"

@@ -1,4 +1,4 @@
-import { defineDatabaseDriver } from "@mailflare/plugin-sdk";
+import { defineDatabaseDriver } from "@genius/workspace-plugin-sdk";
 
 export default defineDatabaseDriver({
 	driver: "postgres-js",
